@@ -3,7 +3,6 @@ name: Contribution Map
 on:
   schedule:
     - cron: "30 18 * * *"
-    - cron: "30 6 * * *"
   workflow_dispatch:
   push:
     paths:
@@ -12,9 +11,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: contribution-map
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

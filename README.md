@@ -8,12 +8,20 @@
 
 <br>
 
+## About
+
+AI and Machine Learning Engineer focused on Python, SQL, NLP, and Generative AI.
+I build practical multilingual, language, and full-stack tools, with an emphasis on
+clear workflows and AI-assisted development.
+
+<br>
+
 ## Featured Builds
 
-**Multilingual AI Translator** — English to Spanish/French translator with real-time Text-to-Speech voice output.
+**Multilingual AI Translator** — converts English text to Spanish or French and provides real-time Text-to-Speech output.
 `Python` `Generative AI` `NLP` `TTS API`
 
-**R-Links** — local full-stack link manager web app, built with AI-assisted development.
+**R-Links** — a local full-stack link manager for organizing and quickly retrieving saved links.
 `Python` `HTML` `CSS` `Antigravity Agent`
 
 [`-> R-Links repo`](https://github.com/rakeshkannepelli/R-Links)
@@ -28,7 +36,7 @@
 <br>
 
 <p align="center">
-  <img src="assets/contrib-map.svg" alt="Contribution map" width="100%" />
+  <img src="assets/contrib-map.svg" alt="Rakesh Kannepelli's GitHub contribution map" width="100%" />
 </p>
 
 <br>
@@ -93,7 +101,7 @@
 [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />](https://www.linkedin.com/in/rakesh-kannepelli-50a456286/)
 [<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />](mailto:rakeshkannepelli@gmail.com)
 [<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />](https://leetcode.com/rakeshkannepelli)
-[<img src="https://img.shields.io/badge/MonkeyType-12D6D6?style=for-the-badge&logo=monkeytype&logoColor=black" alt="MonkeyType" />](https://monkeytype.com/profile/Rakesh-kanneplli)
+[<img src="https://img.shields.io/badge/MonkeyType-12D6D6?style=for-the-badge&logo=monkeytype&logoColor=black" alt="MonkeyType" />](https://monkeytype.com/profile/Rakesh-kannepelli)
 
 </div>
 
