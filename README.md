@@ -1,6 +1,6 @@
 <div align="center">
 <p align="centert">
-  <img src="./assets/newyear-banner-final.svg" width="50%"  alt="2026 taught me. 2027, I build." />
+  <img src="./assets/newyear-banner-final.svg" width="50%"  alt="2026 taught me !  2027, I build." />
 </p>
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00D9FF&height=180&section=header&text=Rakesh%20Kannepelli&fontSize=42&fontColor=00D9FF&animation=fadeIn&fontAlignY=35)
